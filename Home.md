@@ -23,12 +23,12 @@ Install Cordova
 npm install -g cordova
 
 ## Clone Maplecityapp from Gihub and use dev branch
-From DOS CMD
-git clone https://github.com/zywh/mapleapp.git
-Cd mapleapp
-Git branch -a  (List branch)
-git checkout -b dev origin/dev (Switch to dev)
-git push (Prompt username/password so MS code git can remember user/pass)
-#ionic start mapleapp https://github.com/zywh/mapleapp/ --v2  (If no GIT is required, this one will clone mapleapp project)
-Npm install  (Install all dependency)
+* From DOS CMD
+* git clone https://github.com/zywh/mapleapp.git
+* Cd mapleapp
+* Git branch -a  (List branch)
+* git checkout -b dev origin/dev (Switch to dev)
+* git push (Prompt username/password so MS code git can remember user/pass)
+* #ionic start mapleapp https://github.com/zywh/mapleapp/ --v2  (If no GIT is required, this one will clone mapleapp project)
+* Npm install  (Install all dependency)
 
