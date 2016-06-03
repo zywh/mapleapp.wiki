@@ -15,6 +15,7 @@ List branch :  		> git branch -a
 ##Switch to dev branch :	>git checkout -b dev8 origin/dev8
 
 C:\ionic\mapleapp-beta7>git branch -a
+
 `* dev8`
   `master`
   `remotes/origin/HEAD -> origin/master`
