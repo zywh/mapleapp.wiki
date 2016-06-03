@@ -35,4 +35,9 @@ C:\ionic\mapleapp-beta7>git branch -a
 ### Install ionic-angular nightly build
 
 >npm outdated
-> npm install ionic-angular@xxxx
+
+get latest nightly build and download
+
+> npm install ionic-angular@2.0.0-beta.7-201606021731
+
+
